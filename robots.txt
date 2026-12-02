@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://flt-sudo.github.io/sitemap.xml
